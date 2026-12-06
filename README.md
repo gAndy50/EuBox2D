@@ -634,6 +634,9 @@ b2DestroyWorld(worldID)
 puts(1,"Physics simulation finished.\n")
 ```
 
+# EXAMPLE IN ACTION
+[![Video preview](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=[VIDEO_ID](https://www.youtube.com/shorts/i4H132a7LMk))
+
 # LICENSE
 Copyright (c) <2026> <Andy P.>
 
