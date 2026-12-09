@@ -638,7 +638,7 @@ puts(1,"Physics simulation finished.\n")
 https://www.youtube.com/shorts/i4H132a7LMk
 
 # LICENSE
-Copyright (c) <2026> <Andy P.>
+Copyright (c) Andy P. <2026> 
 
 This software is provided 'as-is', without any express or implied warranty. In no event will the authors be held liable for any damages arising from the use of this software.
 
